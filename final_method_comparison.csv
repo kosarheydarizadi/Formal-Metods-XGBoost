@@ -1,0 +1,7 @@
+Dataset,Method,Samples,Runtime (s),Validated Solutions,Validation (%),Result
+Breast Cancer,Basic MILP,114,22.049271,228,100.0,69 Robust / 45 Non-Robust
+Breast Cancer,Optimized MILP,114,6.133623,228,100.0,69 Robust / 45 Non-Robust
+Breast Cancer,Abstraction + Refinement,114,2.925681,114,100.0,69 Robust / 45 Non-Robust
+Breast Cancer,CP-SAT,114,8.840142,45,100.0,69 Robust / 45 Non-Robust
+Breast Cancer,Random Attack,114,1.1695,40,,40 Counterexamples Found
+Spambase,Optimized MILP,200,1729.84,200,100.0,200 Non-Robust

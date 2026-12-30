@@ -1,0 +1,3 @@
+method,mean_leaf_variables,total_runtime_seconds,validated_solutions,validation_percentage
+Basic MILP,363.0,22.04927092699927,228,100.0
+Optimized MILP,111.3157894736842,6.133622716990885,228,100.0

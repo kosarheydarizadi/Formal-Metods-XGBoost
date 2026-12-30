@@ -1,0 +1,3 @@
+dataset,total_test_samples,evaluated_samples,features,trees,max_depth,epsilon,robust_samples,non_robust_samples,validated_samples,validation_percentage,leaf_agreement_percentage,solver,verification_runtime_seconds
+Breast Cancer Wisconsin,114,114,30,50,4,0.1,69,45,114,100.0,100.0,SCIP MILP,6.133623
+Spambase,921,200,57,200,3,0.1,0,200,200,100.0,100.0,SCIP MILP,1729.8400000000001

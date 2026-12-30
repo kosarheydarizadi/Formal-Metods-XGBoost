@@ -1,0 +1,3 @@
+method,runtime_seconds,samples_processed
+Optimized MILP,6.133622716990885,114
+Abstraction + Refinement,2.9256811909990574,114

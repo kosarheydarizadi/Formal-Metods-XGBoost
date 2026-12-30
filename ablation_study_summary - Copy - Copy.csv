@@ -1,0 +1,4 @@
+configuration,mean_leaf_variables,runtime_seconds,validated_solutions,agreement_percentage
+Basic MILP (No Pruning),363.0,22.04927092699927,228,100.0
+Optimized MILP (Reachability Pruning),111.3157894736842,6.133622716990885,228,100.0
+Abstraction + Refinement,,2.9256811909990574,114,100.0

@@ -1,0 +1,3 @@
+solver,total_runtime_seconds,samples,agreement_percentage
+Optimized MILP,6.133622716990885,114,100.0
+CP-SAT,8.840142011642456,114,100.0

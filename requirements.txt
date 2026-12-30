@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+xgboost
+ortools
+python-sat
+scipy
+matplotlib
